@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Igues de Lacerda
-- 👀 I’m interested in frontend mobile and backend development
-- 🌱 I’m currently learning React for frontend implementations
+- 👀 I’m interested in full-stack development web and mobile
+- 🌱 I’m currently learning software engineering with AI
 - 📫 How to reach me: https://www.facebook.com/igues.lacerda
 
 <!---
